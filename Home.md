@@ -1,0 +1,2 @@
+Welcome to the Journal-Entries wiki!
+9/17/26-Journal Entry 2: Read this week's assigned book chapter and learned about GDD's or Game design documents, and how you can implement them into your game and really develop everything, and get to the point.
