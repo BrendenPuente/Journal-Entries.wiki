@@ -1,1 +1,3 @@
 9/17/26-Journal Entry 2: Read this week's assigned book chapter and learned about GDD's or Game design documents, and how you can implement them into your game and really develop everything, and get to the point.
+9/24/26-Journal Entry 3:This Week in the book i learned what the three Cs is (Character,Camera,Controls,)
+10/01/26-Journal Entry 4:This week in the book i learned how to properly implement UI into my game.
